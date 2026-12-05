@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Mesin YT Kangbas",
+  "description": "Mesin YT Kangbas — Suite Kreator AI: Konten Ngaji, Buat Lagu AI (Kie.ai/Suno), Animasi Foto ke Video, Galeri Lokal, dan Manajemen API Key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
